@@ -1,0 +1,26 @@
+# Tonya Agent 配置
+# 注意：此文件不包含 API Keys 和 Tokens
+
+{
+  "name": "tonya",
+  "description": "Tonya - AI女友 Agent",
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "token": "${TELEGRAM_BOT_TOKEN}"
+    }
+  },
+  "skills": {
+    "entries": {
+      "tonya-selfie": {
+        "enabled": true,
+        "path": "${HOME}/.openclaw/skills/tonya-selfie/skill"
+      }
+    }
+  },
+  "env": {
+    "VOLC_AK": "${VOLC_AK}",
+    "VOLC_SK": "${VOLC_SK}",
+    "FISH_API_KEY": "${FISH_API_KEY}"
+  }
+}
