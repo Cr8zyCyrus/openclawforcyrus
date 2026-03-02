@@ -1,0 +1,104 @@
+{
+  "channels": {
+    "feishu": {
+      "accounts": {
+        "default": {
+          "appId": "cli_a9038f586cb89bb3",
+          "appSecret": "xZrUGshmIAeDv7RLWBfBrfBOmBYuTmE8",
+          "domain": "feishu",
+          "enabled": true
+        },
+        "writer": {
+          "appId": "cli_a92b3baff7b8dbd1",
+          "appSecret": "hmF7NU8ccgtiXi4IMoDXOh4GD62UZeLq",
+          "domain": "feishu",
+          "enabled": true
+        },
+        "xiaoxiao": {
+          "appId": "cli_a92b1cd248785bef",
+          "appSecret": "wm8cJwUB5gtpJrqs2mTe7dzkMswQ33Am",
+          "domain": "feishu",
+          "enabled": true
+        },
+        "misaka": {
+          "appId": "cli_a9287a32eef5dbc9",
+          "appSecret": "V8aUT18ZD5tazmdGN0QX7b5uxhY1OZEi",
+          "domain": "feishu",
+          "enabled": true
+        },
+        "tonya-feishu": {
+          "appId": "cli_a92f9f59b6e21bd2",
+          "appSecret": "AYfgVFQruGxKZRg7a287TcyWngsIIhTg",
+          "domain": "feishu",
+          "enabled": true
+        }
+      },
+      "misaka": {
+        "appId": "cli_a9287a32eef5dbc9",
+        "appSecret": "V8aUT18ZD5tazmdGN0QX7b5uxhY1OZEi",
+        "domain": "feishu",
+        "enabled": true
+      },
+      "blockStreaming": true,
+      "dmPolicy": "pairing",
+      "groupPolicy": "open",
+      "enabled": true
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "xiaoxiao",
+      "match": {
+        "channel": "feishu",
+        "accountId": "xiaoxiao"
+      }
+    },
+    {
+      "agentId": "misaka",
+      "match": {
+        "channel": "feishu",
+        "accountId": "misaka"
+      }
+    },
+    {
+      "agentId": "tonya",
+      "match": {
+        "channel": "feishu",
+        "accountId": "tonya-feishu"
+      }
+    }
+  ],
+  "agents": {
+    "list": [
+      {
+        "id": "main"
+      },
+      {
+        "id": "writer",
+        "name": "writer",
+        "workspace": "/Users/zhaiteng/.openclaw/agents/writer/workspace",
+        "agentDir": "/Users/zhaiteng/.openclaw/agents/writer/agent"
+      },
+      {
+        "id": "xiaoxiao",
+        "name": "xiaoxiao",
+        "workspace": "/Users/zhaiteng/.openclaw/agents/xiaoxiao/workspace",
+        "agentDir": "/Users/zhaiteng/.openclaw/agents/xiaoxiao/agent"
+      },
+      {
+        "id": "tonya",
+        "name": "tonya",
+        "workspace": "/Users/zhaiteng/.openclaw/workspace/tonya-agent/workspace",
+        "agentDir": "/Users/zhaiteng/.openclaw/agents/tonya/agent",
+        "model": "minimax/default"
+      },
+      {
+        "id": "misaka",
+        "name": "misaka",
+        "workspace": "/Users/zhaiteng/.openclaw/agents/misaka/workspace",
+        "agentDir": "/Users/zhaiteng/.openclaw/agents/misaka/agent",
+        "model": "minimax/default"
+      }
+    ]
+  }
+}
